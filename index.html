@@ -50,6 +50,47 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-art{transform:none;margin-left:0}
   .hero-character{width:100%;height:100%;object-fit:contain;object-position:center}
 }
+
+/* Hero refinement: larger heading and character aligned from the top */
+@media(max-width:760px){
+  .hero{
+    grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+    align-items:start;
+    gap:0;
+    padding:28px 0 22px;
+  }
+  .hero-copy{align-self:start;padding-top:0}
+  .hero-art{
+    height:320px;
+    align-self:center;
+    margin-top:12px;
+    overflow:visible;
+  }
+  .hero-character{
+    width:178%;
+    max-height:340px;
+    height:100%;
+    object-fit:contain;
+    object-position:center top;
+    transform:translateX(-17%);
+  }
+  h1{
+    font-size:clamp(29px,8.2vw,37px);
+    line-height:1.06;
+    letter-spacing:-1.35px;
+    margin:17px 0 14px;
+  }
+  .hero-copy p{font-size:12.2px;line-height:1.52}
+  .hero-buttons{gap:9px}
+}
+@media(max-width:390px){
+  .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding-top:24px}
+  .hero-art{height:290px}
+  .hero-character{width:190%;max-height:310px;transform:translateX(-19%)}
+  h1{font-size:clamp(27px,7.9vw,32px);letter-spacing:-1.1px}
+  .hero-copy p{font-size:11.3px}
+}
+
 </style>
 </head>
 <body>
