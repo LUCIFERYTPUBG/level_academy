@@ -725,6 +725,36 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-copy{width:57%!important;max-width:57%!important}
   .hero-art{width:47%!important;height:clamp(250px,66vw,300px)!important;top:74px!important}
 }
+/* Hero image placement: responsive, frameless, no copy/stat overlap */
+.hero{display:grid!important;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;align-items:center!important;gap:0!important;min-height:0!important;height:auto!important;padding:32px 0 24px!important;margin:0!important;overflow:visible!important}
+.hero-copy{grid-column:1!important;grid-row:1!important;width:100%!important;max-width:none!important;min-width:0!important;position:relative!important;z-index:2!important;padding:0!important;margin:0!important;transform:none!important}
+.hero-copy h1{width:100%!important;max-width:100%!important}
+.hero-copy .typewriter-copy{width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important}
+.hero-buttons{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:10px!important;width:100%!important;margin:0!important}
+.hero-buttons a{width:auto!important;max-width:100%!important;white-space:normal!important}
+.hero-art{grid-column:2!important;grid-row:1!important;position:relative!important;align-self:stretch!important;justify-self:stretch!important;width:100%!important;height:clamp(380px,42vw,520px)!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;display:block!important;transform:none!important;z-index:1!important;border:0!important;border-radius:0!important;background:radial-gradient(ellipse at 58% 48%,rgba(105,25,91,.22),transparent 62%)!important}
+.hero-character{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center bottom!important;transform:none!important;transform-origin:center bottom!important;margin:0!important;border:0!important;border-radius:0!important;filter:drop-shadow(0 0 22px rgba(0,217,255,.18))!important;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
+.hero-art .art-glow{width:100%!important;height:70%!important;left:0!important;bottom:4%!important}
+.hero-art .moon,.hero-art .petal,.hero-art .floating-card{display:none!important}
+@media(max-width:760px){
+.hero{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)!important;align-items:start!important;padding:22px 0 18px!important;min-height:0!important;height:auto!important}
+.hero-copy{align-self:start!important}
+.hero-copy h1{font-size:clamp(22px,6.2vw,30px)!important;line-height:1.08!important;letter-spacing:-.75px!important;margin:15px 0 12px!important}
+.hero-copy .typewriter-copy{font-size:clamp(10px,2.8vw,12px)!important;line-height:1.5!important;margin:0 0 14px!important}
+.hero-buttons{flex-direction:column!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:8px!important}
+.hero-buttons a{width:100%!important;min-width:0!important;min-height:40px!important;padding:9px 6px!important;font-size:clamp(9px,2.5vw,11px)!important;line-height:1.2!important;text-align:center!important}
+.hero-art{height:clamp(260px,76vw,330px)!important;align-self:start!important;margin:0!important;overflow:hidden!important}
+.hero-character{object-position:center bottom!important;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%)}
+.hero-art .art-glow{width:100%!important;height:62%!important}
+.stats{position:relative!important;z-index:3!important;margin-top:0!important}
+}
+@media(max-width:390px){
+.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important;padding-top:18px!important}
+.hero-copy h1{font-size:clamp(21px,6vw,25px)!important}
+.hero-copy .typewriter-copy{font-size:10px!important}
+.hero-art{height:clamp(245px,72vw,285px)!important}
+.hero-buttons a{font-size:8.8px!important;padding:8px 4px!important}
+}
 </style>
 </head>
 <body>
