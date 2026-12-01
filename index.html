@@ -831,6 +831,47 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-art{top:62px!important;width:42%!important}
   .hero-buttons a{font-size:9px!important;min-height:34px!important;padding:7px 3px!important}
 }
+
+/* Final image-fit fix: show the complete portrait without cropping */
+.hero-art{
+  background:radial-gradient(ellipse at 58% 48%,rgba(105,25,91,.18),transparent 65%)!important;
+}
+.hero-character{
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  transform:none!important;
+  clip-path:none!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+  mix-blend-mode:screen!important;
+}
+@media(max-width:760px){
+  .hero-art{
+    top:66px!important;
+    right:0!important;
+    bottom:0!important;
+    width:43%!important;
+    height:auto!important;
+    overflow:visible!important;
+  }
+  .hero-character{
+    position:absolute!important;
+    inset:0!important;
+    width:100%!important;
+    height:100%!important;
+    max-width:100%!important;
+    max-height:100%!important;
+    object-fit:contain!important;
+    object-position:center bottom!important;
+    transform:none!important;
+    clip-path:none!important;
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 96%,transparent 100%)!important;
+    mask-image:linear-gradient(to bottom,#000 0%,#000 96%,transparent 100%)!important;
+  }
+}
+@media(max-width:390px){
+  .hero-art{top:62px!important;width:42%!important}
+}
 </style>
 </head>
 <body>
