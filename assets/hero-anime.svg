@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" role="img" aria-labelledby="title">
+<title id="title">LEVEL Academy anime hero character</title>
+<defs>
+ <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#b8cce5"/><stop offset=".72" stop-color="#6e8cac"/><stop offset="1" stop-color="#24344f"/></linearGradient>
+ <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2f6fc"/><stop offset=".45" stop-color="#b6c7dc"/><stop offset="1" stop-color="#52637d"/></linearGradient>
+ <linearGradient id="mask" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#26374f"/><stop offset="1" stop-color="#0a1222"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#00d9ff" stop-opacity=".28"/><stop offset="1" stop-color="#00d9ff" stop-opacity="0"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<ellipse cx="340" cy="380" rx="270" ry="290" fill="url(#glow)"/>
+<circle cx="338" cy="365" r="250" fill="none" stroke="#00d9ff" stroke-width="4" opacity=".65"/>
+<circle cx="338" cy="365" r="224" fill="none" stroke="#66efff" stroke-width="1.5" stroke-dasharray="8 16" opacity=".45"/>
+<ellipse cx="334" cy="674" rx="218" ry="28" fill="#00d9ff" opacity=".17" filter="url(#shadow)"/>
+<!-- shoulders and coat -->
+<path d="M155 720 180 505q18-76 100-95l72 33 76-34q91 26 112 105l42 206Z" fill="url(#coat)" stroke="#d9e7f8" stroke-width="5"/>
+<path d="M180 512 286 438l66 63-40 219H155Z" fill="#e7eff8"/>
+<path d="m425 445 113 67 44 208H393l-48-219Z" fill="#667b99"/>
+<path d="m290 438 65 64 42 218H299l-31-218Z" fill="#c8d6e8" stroke="#8da2bf" stroke-width="4"/>
+<path d="m299 466 55 50-22 42-39-50Z" fill="#f7fbff"/>
+<!-- neck -->
+<path d="M275 376h126v112q-57 49-126 0Z" fill="#d9aeb0"/>
+<!-- head silhouette -->
+<path d="M205 182q12-111 135-125 145 10 169 144l-25 156q-45 80-150 81-107-12-145-100Z" fill="#e9c1c1"/>
+<!-- hair back -->
+<path d="M174 273 100 168l110 35L153 83l143 91L270 30l114 128 69-115 8 147 99-69-54 130 41 84-64 7-13 110-62-63-15-123-47-72-63 31-51-45-26 99-39-59-32 92-46-45Z" fill="url(#hair)" stroke="#9fb7d3" stroke-width="4" stroke-linejoin="round"/>
+<!-- face details -->
+<path d="M222 253q48-34 93-4l-12 25q-42-16-81 7Z" fill="#30384b"/>
+<path d="M340 248q48-31 92 5l-10 24q-42-17-77 4Z" fill="#30384b"/>
+<path d="M239 275q31-17 64 0l-15 18q-27-8-44 2Z" fill="#f8f7fb"/>
+<path d="M361 275q31-17 64 0l-15 18q-27-8-44 2Z" fill="#f8f7fb"/>
+<path d="M255 286q25-19 49-2l-9 13q-22-5-33 4Z" fill="#e83b61"/>
+<path d="M378 286q25-19 49-2l-9 13q-22-5-33 4Z" fill="#e83b61"/>
+<path d="M320 285 303 342l30 7" fill="none" stroke="#b9808f" stroke-width="5" stroke-linecap="round"/>
+<!-- face mask -->
+<path d="M205 320q120 31 255-3l-34 118q-92 55-173 0Z" fill="url(#mask)" stroke="#7189a8" stroke-width="4"/>
+<path d="M228 353q103 28 208 0M242 379q85 24 174 0" fill="none" stroke="#526982" stroke-width="3" opacity=".65"/>
+<!-- dramatic fringe -->
+<path d="M169 226 126 124l115 69-19-133 104 115 36-144 45 146 95-89-40 132-58 20-48-60-47 75-47-57-39 70-30-48-32 67-32-52Z" fill="url(#hair)" stroke="#dbe8f7" stroke-width="4" stroke-linejoin="round"/>
+<path d="M275 193 248 105l60 78 25-105 36 114 52-60-24 80-51 37-40-31-31 38Z" fill="#f5f9ff" opacity=".82"/>
+<!-- headband / ear details -->
+<path d="M195 211q-30 86-8 167" fill="none" stroke="#172338" stroke-width="18"/>
+<path d="M187 281q-37-9-36 31t36 32" fill="#d8b1b4" stroke="#8298b4" stroke-width="5"/>
+<!-- cloak collar -->
+<path d="m185 477 105-39 70 69-49 72-125-95Z" fill="#f5f8fc" stroke="#8fa4c0" stroke-width="5"/>
+<path d="m426 453 94 58-87 110-78-114Z" fill="#dce7f4" stroke="#8fa4c0" stroke-width="5"/>
+<!-- shoulder emblem -->
+<rect x="443" y="558" width="92" height="100" rx="12" fill="#18263d" stroke="#8ca3c0" stroke-width="5"/>
+<circle cx="489" cy="607" r="30" fill="none" stroke="#b9d4f1" stroke-width="6"/>
+<path d="M468 608q26-28 43 0-8 21-29 15" fill="none" stroke="#b9d4f1" stroke-width="5"/>
+<!-- kanji-inspired decorative vertical glyphs -->
+<g fill="#142238" font-family="serif" font-size="48" font-weight="700"><text x="553" y="466">忍</text><text x="553" y="520">道</text><text x="553" y="574">心</text></g>
+<!-- floating cyan shards -->
+<path d="m72 302 36-21-17 42Z" fill="#00d9ff"/><path d="m555 205 47-29-25 47Z" fill="#00d9ff"/><path d="m92 575 42-19-24 35Z" fill="#66efff"/>
+</svg>
