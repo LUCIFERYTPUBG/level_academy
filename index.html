@@ -318,6 +318,41 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-buttons a{font-size:8.5px!important;padding:9px 4px!important}
 }
 
+
+/* Remove excess blank space above hero; keep copy and art aligned to top */
+@media(max-width:760px){
+  main#home{padding-top:0!important;margin-top:0!important}
+  .hero{
+    align-items:start!important;
+    padding:12px 0 0!important;
+    margin-top:0!important;
+    min-height:0!important;
+  }
+  .hero-copy{
+    align-self:start!important;
+    transform:none!important;
+    margin-top:0!important;
+  }
+  .hero-copy .typewriter-copy{
+    min-height:0!important;
+    height:auto!important;
+    margin-bottom:12px!important;
+  }
+  .hero-art{
+    align-self:start!important;
+    margin-top:0!important;
+    height:clamp(270px,76vw,330px)!important;
+  }
+  .hero-character{
+    object-position:top center!important;
+  }
+}
+@media(max-width:390px){
+  .hero{padding-top:10px!important}
+  .hero-art{height:270px!important}
+  .hero-copy .typewriter-copy{min-height:0!important}
+}
+
 </style>
 </head>
 <body>
