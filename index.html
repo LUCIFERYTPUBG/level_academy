@@ -257,6 +257,67 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-buttons a{font-size:8.5px!important;padding:8px 4px!important}
 }
 
+
+/* Mobile hero: remove reserved typing gap, lower copy slightly, enlarge character */
+@media(max-width:760px){
+  .hero{
+    grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)!important;
+    align-items:center!important;
+    padding:30px 0 18px!important;
+    gap:0!important;
+  }
+  .hero-copy{
+    align-self:center!important;
+    transform:translateY(8px)!important;
+    z-index:5!important;
+  }
+  .hero-copy .typewriter-copy{
+    min-height:0!important;
+    height:auto!important;
+    margin-bottom:14px!important;
+    line-height:1.48!important;
+  }
+  .hero-art{
+    height:clamp(300px,86vw,360px)!important;
+    align-self:center!important;
+    overflow:visible!important;
+    margin:0!important;
+  }
+  .hero-character{
+    width:132%!important;
+    height:100%!important;
+    max-height:none!important;
+    max-width:none!important;
+    object-fit:contain!important;
+    object-position:center center!important;
+    transform:translateX(-12%) scale(1.08)!important;
+    transform-origin:center center!important;
+  }
+  .hero-buttons{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    gap:7px!important;
+    align-items:stretch!important;
+  }
+  .hero-buttons a{
+    width:100%!important;
+    min-width:0!important;
+    white-space:normal!important;
+    padding:10px 5px!important;
+    font-size:clamp(8.5px,2.45vw,10.5px)!important;
+    line-height:1.2!important;
+  }
+}
+@media(max-width:390px){
+  .hero{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr)!important;padding-top:28px!important}
+  .hero-copy{transform:translateY(6px)!important}
+  .hero-copy h1{font-size:clamp(21px,6.3vw,26px)!important;line-height:1.08!important}
+  .hero-copy .typewriter-copy{min-height:0!important;font-size:10.5px!important}
+  .hero-art{height:315px!important}
+  .hero-character{width:142%!important;transform:translateX(-13%) scale(1.1)!important}
+  .hero-buttons a{font-size:8.5px!important;padding:9px 4px!important}
+}
+
 </style>
 </head>
 <body>
