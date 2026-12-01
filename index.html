@@ -591,6 +591,102 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-buttons .primary,.hero-buttons .outline-btn{font-size:8.3px!important;padding:7px 3px!important}
 }
 
+
+/* Mobile: keep Kakashi inside the marked portrait frame and away from text */
+@media (max-width:760px){
+  .hero{
+    display:block!important;
+    position:relative!important;
+    min-height:clamp(480px,130vw,560px)!important;
+    padding:16px 0 20px!important;
+    margin:0!important;
+    overflow:visible!important;
+  }
+  .hero-copy{
+    width:57%!important;
+    max-width:57%!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    position:relative!important;
+    z-index:3!important;
+  }
+  .hero-copy h1{
+    width:100%!important;
+    max-width:100%!important;
+    font-size:clamp(22px,6.2vw,30px)!important;
+    line-height:1.06!important;
+    letter-spacing:-.7px!important;
+    overflow-wrap:normal!important;
+    word-break:normal!important;
+  }
+  .hero-copy .typewriter-copy{
+    width:100%!important;
+    max-width:100%!important;
+    height:6.3em!important;
+    min-height:6.3em!important;
+    max-height:6.3em!important;
+    overflow:hidden!important;
+    font-size:clamp(10px,2.75vw,12px)!important;
+    line-height:1.48!important;
+    margin-bottom:12px!important;
+  }
+  .hero-buttons{
+    width:100%!important;
+    display:flex!important;
+    flex-direction:column!important;
+    flex-wrap:nowrap!important;
+    gap:7px!important;
+    align-items:stretch!important;
+    margin:0!important;
+  }
+  .hero-buttons .primary,.hero-buttons .outline-btn{
+    width:100%!important;
+    min-width:0!important;
+    min-height:40px!important;
+    padding:8px 5px!important;
+    font-size:clamp(9px,2.5vw,11px)!important;
+    line-height:1.2!important;
+    white-space:normal!important;
+    text-align:center!important;
+  }
+  .hero-art{
+    position:absolute!important;
+    top:76px!important;
+    right:0!important;
+    width:41%!important;
+    height:clamp(240px,60vw,430px)!important;
+    min-height:0!important;
+    margin:0!important;
+    padding:0!important;
+    overflow:hidden!important;
+    display:block!important;
+    z-index:1!important;
+  }
+  .hero-character{
+    position:absolute!important;
+    inset:0!important;
+    display:block!important;
+    width:100%!important;
+    height:100%!important;
+    max-width:100%!important;
+    max-height:100%!important;
+    object-fit:contain!important;
+    object-position:center bottom!important;
+    transform:none!important;
+    margin:0!important;
+  }
+  .hero-art .art-glow{width:100%!important;height:65%!important;left:0!important;bottom:5%!important}
+  .hero-art .petal,.hero-art .floating-card,.hero-art .moon{display:none!important}
+}
+@media(max-width:390px){
+  .hero{min-height:clamp(465px,128vw,520px)!important}
+  .hero-copy{width:57%!important;max-width:57%!important}
+  .hero-copy h1{font-size:clamp(21px,6vw,25px)!important}
+  .hero-copy .typewriter-copy{font-size:10px!important;height:6.3em!important;min-height:6.3em!important;max-height:6.3em!important}
+  .hero-art{width:41%!important;height:clamp(235px,60vw,290px)!important;top:74px!important}
+}
+
 </style>
 </head>
 <body>
