@@ -91,6 +91,59 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-copy p{font-size:11.3px}
 }
 
+
+/* Fix mobile hero text wrapping and prevent Kakashi from covering copy */
+@media(max-width:760px){
+  .hero{
+    display:grid !important;
+    grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr) !important;
+    align-items:center !important;
+    gap:0 !important;
+    padding:24px 0 18px !important;
+    min-height:0 !important;
+  }
+  .hero-copy{
+    grid-column:1 !important;grid-row:1 !important;
+    width:100% !important;min-width:0 !important;max-width:none !important;
+    position:relative !important;z-index:4 !important;
+    padding:0 !important;
+  }
+  .hero-art{
+    grid-column:2 !important;grid-row:1 !important;
+    width:100% !important;min-width:0 !important;
+    height:270px !important;min-height:0 !important;
+    margin:0 !important;padding:0 !important;
+    overflow:hidden !important;transform:none !important;
+    position:relative !important;z-index:1 !important;
+  }
+  .hero-character{
+    display:block !important;width:100% !important;height:100% !important;
+    max-height:270px !important;object-fit:contain !important;
+    object-position:center bottom !important;
+    transform:none !important;margin:0 !important;
+  }
+  .hero-copy h1{
+    font-size:clamp(23px,6.7vw,30px) !important;
+    line-height:1.08 !important;letter-spacing:-1.05px !important;
+    overflow-wrap:normal !important;word-break:normal !important;
+    margin:14px 0 12px !important;
+  }
+  .hero-copy p{font-size:11.5px !important;line-height:1.5 !important;margin:0 0 14px !important}
+  .hero-buttons{display:flex !important;flex-direction:column !important;align-items:flex-start !important;gap:8px !important}
+  .hero-buttons a{max-width:100% !important;min-width:0 !important;white-space:normal !important;padding:10px 11px !important;font-size:10px !important;line-height:1.25 !important}
+  .eyebrow{font-size:9px !important;padding:7px 8px !important;max-width:100% !important}
+  .moon,.petal,.floating-card{display:none !important}
+  .art-glow{width:120px !important;height:120px !important}
+}
+@media(max-width:390px){
+  .hero{grid-template-columns:minmax(0,1.24fr) minmax(0,.76fr) !important}
+  .hero-art{height:245px !important}
+  .hero-character{max-height:245px !important}
+  .hero-copy h1{font-size:clamp(22px,6.4vw,26px) !important;letter-spacing:-.9px !important}
+  .hero-copy p{font-size:10.5px !important}
+  .hero-buttons a{font-size:9.5px !important;padding:9px 10px !important}
+}
+
 </style>
 </head>
 <body>
