@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" role="img" aria-label="LEVEL Academy">
+<g fill="none" stroke="#8b0d1c" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M48 12H12V118H48M82 12H118V118H82"/>
+<path d="M48 31H30V99H48M82 31H100V99H82"/>
+<path d="M48 12H82V31H48M48 99H82V118H48" fill="#8b0d1c" stroke="none"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="68" letter-spacing="-2">
+<text x="145" y="76" fill="#fff">LE</text><text x="228" y="76" fill="#8b0d1c">V</text><text x="276" y="76" fill="#fff">EL</text>
+</g>
+<text x="148" y="111" fill="#8b0d1c" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="11">ACADEMY</text>
+</svg>
