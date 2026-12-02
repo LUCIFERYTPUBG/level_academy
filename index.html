@@ -1448,6 +1448,62 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   }
 }
 
+
+
+/* FINAL HERO COPY BACKDROP FIX: campus image behind eyebrow, headline, description and both buttons */
+@media (max-width:760px){
+  .hero-copy{
+    position:relative!important;
+    isolation:isolate!important;
+    background:transparent!important;
+    overflow:visible!important;
+  }
+  .hero-copy::before{
+    content:""!important;
+    display:block!important;
+    position:absolute!important;
+    z-index:-1!important;
+    top:-22px!important;
+    bottom:-18px!important;
+    left:calc(50% - 50vw)!important;
+    width:100vw!important;
+    height:auto!important;
+    pointer-events:none!important;
+    background:
+      linear-gradient(180deg,rgba(8,5,18,.30) 0%,rgba(8,5,18,.36) 52%,rgba(8,5,18,.54) 100%),
+      linear-gradient(90deg,rgba(8,5,18,.50) 0%,rgba(8,5,18,.22) 72%,rgba(8,5,18,.32) 100%),
+      url('/assets/hero-bg-mobile.jpg') center center / cover no-repeat!important;
+    border-radius:0!important;
+  }
+  .hero-copy .hero-buttons a{
+    position:relative!important;
+    z-index:1!important;
+  }
+}
+@media (min-width:761px){
+  .hero-copy{
+    position:relative!important;
+    isolation:isolate!important;
+    background:transparent!important;
+  }
+  .hero-copy::before{
+    content:""!important;
+    display:block!important;
+    position:absolute!important;
+    z-index:-1!important;
+    top:-28px!important;
+    bottom:-26px!important;
+    left:calc(50% - 50vw)!important;
+    width:100vw!important;
+    pointer-events:none!important;
+    background:
+      linear-gradient(180deg,rgba(8,5,18,.26) 0%,rgba(8,5,18,.38) 60%,rgba(8,5,18,.62) 100%),
+      linear-gradient(90deg,rgba(8,5,18,.68) 0%,rgba(8,5,18,.30) 70%,rgba(8,5,18,.18) 100%),
+      url('/assets/hero-bg-desktop.jpg') center center / cover no-repeat!important;
+    border-radius:0!important;
+  }
+}
+
 </style>
 </head>
 <body>
