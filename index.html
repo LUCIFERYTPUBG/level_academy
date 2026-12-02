@@ -877,6 +877,62 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
 .hero-copy .typewriter-copy{box-sizing:border-box!important;height:6.4em!important;min-height:6.4em!important;max-height:6.4em!important;flex:0 0 6.4em!important;overflow:hidden!important}
 @media(max-width:760px){.hero-copy .typewriter-copy{height:6.4em!important;min-height:6.4em!important;max-height:6.4em!important;flex:0 0 6.4em!important;margin-bottom:10px!important}}
 @media(max-width:390px){.hero-copy .typewriter-copy{height:6.8em!important;min-height:6.8em!important;max-height:6.8em!important;flex:0 0 6.8em!important}}
+
+/* Final mobile hero stability: keep copy and CTA positions fixed while typing */
+@media(max-width:760px){
+  .hero{
+    display:block!important;position:relative!important;
+    min-height:0!important;height:auto!important;
+    padding:22px 0 14px!important;margin:0!important;
+    overflow:visible!important;
+  }
+  .hero-copy{
+    width:59%!important;max-width:59%!important;min-width:0!important;
+    display:flex!important;flex-direction:column!important;
+    justify-content:flex-start!important;align-items:flex-start!important;
+    margin:0!important;padding:0!important;
+    position:relative!important;z-index:3!important;
+    transform:none!important;
+  }
+  .hero-copy .eyebrow{max-width:100%!important}
+  .hero-copy h1{width:100%!important}
+  .hero-copy .typewriter-copy{
+    display:block!important;box-sizing:border-box!important;
+    height:7.4em!important;min-height:7.4em!important;max-height:7.4em!important;
+    flex:0 0 7.4em!important;
+    margin:0 0 10px!important;padding:0!important;
+    line-height:1.45!important;overflow:hidden!important;
+    align-self:stretch!important;
+  }
+  .hero-buttons{
+    display:flex!important;flex-direction:column!important;
+    align-items:stretch!important;gap:7px!important;
+    width:100%!important;margin:0!important;padding:0!important;
+  }
+  .hero-buttons a{width:100%!important;min-height:42px!important}
+  .hero-art{
+    position:absolute!important;top:92px!important;right:0!important;bottom:0!important;
+    width:42%!important;height:auto!important;margin:0!important;padding:0!important;
+    overflow:hidden!important;z-index:1!important;transform:none!important;
+  }
+  .hero-character{
+    position:absolute!important;inset:0!important;
+    display:block!important;width:100%!important;height:100%!important;
+    max-width:100%!important;max-height:100%!important;
+    object-fit:contain!important;object-position:center bottom!important;
+    transform:none!important;clip-path:none!important;
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 94%,transparent 100%)!important;
+    mask-image:linear-gradient(to bottom,#000 0%,#000 94%,transparent 100%)!important;
+  }
+  .art-glow{width:100%!important;height:100%!important}
+  .moon,.petal,.floating-card{display:none!important}
+}
+@media(max-width:390px){
+  .hero-copy .typewriter-copy{
+    height:8.2em!important;min-height:8.2em!important;max-height:8.2em!important;
+    flex-basis:8.2em!important;
+  }
+}
 </style>
 </head>
 <body>
@@ -952,18 +1008,16 @@ if(typewriterEl){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     typewriterEl.textContent=fullText;
   }else{
-    let pos=0,removing=false;
+    let pos=0;
     typewriterEl.textContent='';
     const typeStep=()=>{
       typewriterEl.textContent=fullText.slice(0,pos);
-      if(!removing&&pos>=fullText.length){
-        removing=true;setTimeout(typeStep,1500);return;
+      if(pos<fullText.length){
+        pos++;
+        setTimeout(typeStep,38);
+      }else{
+        /* Keep the completed text and caret in place; do not erase/retype. */
       }
-      if(removing&&pos<=0){
-        removing=false;setTimeout(typeStep,420);return;
-      }
-      pos+=removing?-1:1;
-      setTimeout(typeStep,removing?24:38);
     };
     setTimeout(typeStep,450);
   }
