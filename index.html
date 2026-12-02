@@ -1366,6 +1366,17 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   }
 }
 
+
+/* Final mobile hero spacing correction: remove the empty strip above the badge */
+@media(max-width:760px){
+  .hero{
+    padding-top:0!important;
+  }
+  .hero-copy::before{
+    top:0!important;
+  }
+}
+
 </style>
 </head>
 <body>
