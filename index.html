@@ -1031,17 +1031,30 @@ if(typewriterEl){
     typewriterEl.textContent=fullText;
   }else{
     let pos=0;
+    let deleting=false;
     typewriterEl.textContent='';
-    const typeStep=()=>{
-      typewriterEl.textContent=fullText.slice(0,pos);
-      if(pos<fullText.length){
-        pos++;
-        setTimeout(typeStep,38);
+    const typeLoop=()=>{
+      if(!deleting){
+        pos=Math.min(pos+1,fullText.length);
+        typewriterEl.textContent=fullText.slice(0,pos);
+        if(pos>=fullText.length){
+          deleting=true;
+          setTimeout(typeLoop,1600);
+        }else{
+          setTimeout(typeLoop,38);
+        }
       }else{
-        /* Keep the completed text and caret in place; do not erase/retype. */
+        pos=Math.max(pos-1,0);
+        typewriterEl.textContent=fullText.slice(0,pos);
+        if(pos<=0){
+          deleting=false;
+          setTimeout(typeLoop,450);
+        }else{
+          setTimeout(typeLoop,19);
+        }
       }
     };
-    setTimeout(typeStep,450);
+    setTimeout(typeLoop,450);
   }
 }
 
