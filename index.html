@@ -1504,6 +1504,25 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   }
 }
 
+
+/* HERO BACKDROP: extend above the eyebrow badge so no plain gap remains */
+@media (max-width:760px){
+  .hero-copy::before{
+    top:-92px!important;
+    bottom:-18px!important;
+    background-position:center top!important;
+    background-size:cover!important;
+  }
+}
+@media (min-width:761px){
+  .hero-copy::before{
+    top:-64px!important;
+    bottom:-26px!important;
+    background-position:center top!important;
+    background-size:cover!important;
+  }
+}
+
 </style>
 </head>
 <body>
