@@ -1377,6 +1377,77 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   }
 }
 
+
+
+/* HERO PATCH — one continuous night-campus background behind copy, buttons and character */
+@media (max-width:760px){
+  .hero{
+    position:relative!important;
+    isolation:isolate!important;
+    overflow:visible!important;
+    padding-top:18px!important;
+    padding-bottom:0!important;
+    background:transparent!important;
+  }
+  .hero::after{
+    content:""!important;
+    display:block!important;
+    position:absolute!important;
+    z-index:-1!important;
+    top:0!important;
+    bottom:0!important;
+    left:calc(50% - 50vw)!important;
+    width:100vw!important;
+    height:100%!important;
+    pointer-events:none!important;
+    background:
+      linear-gradient(180deg,rgba(8,5,18,.14) 0%,rgba(8,5,18,.18) 44%,rgba(8,5,18,.30) 76%,rgba(9,7,13,.92) 100%),
+      linear-gradient(90deg,rgba(8,5,18,.44) 0%,rgba(8,5,18,.20) 58%,rgba(8,5,18,.18) 100%),
+      url('/assets/hero-bg-mobile.jpg') center top / cover no-repeat!important;
+  }
+  .hero-copy{
+    position:relative!important;
+    z-index:3!important;
+    background:transparent!important;
+    isolation:auto!important;
+  }
+  .hero-copy::before{
+    content:none!important;
+    display:none!important;
+  }
+  .hero-art{
+    position:relative!important;
+    z-index:2!important;
+    background:transparent!important;
+    margin-top:0!important;
+    overflow:visible!important;
+  }
+  .hero-character{
+    object-position:center bottom!important;
+    mix-blend-mode:screen!important;
+  }
+}
+@media (min-width:761px) and (max-width:1100px){
+  .hero::after{
+    display:block!important;
+    height:calc(100% + 70px)!important;
+    background:
+      linear-gradient(180deg,rgba(9,7,13,.16) 0%,rgba(9,7,13,.25) 68%,rgba(9,7,13,.92) 100%),
+      linear-gradient(90deg,rgba(9,7,13,.76) 0%,rgba(9,7,13,.42) 45%,rgba(9,7,13,.12) 100%),
+      url('/assets/hero-bg-tablet.jpg') center top / cover no-repeat!important;
+  }
+}
+@media (min-width:1101px){
+  .hero::after{
+    display:block!important;
+    height:calc(100% + 70px)!important;
+    background:
+      linear-gradient(180deg,rgba(9,7,13,.14) 0%,rgba(9,7,13,.24) 68%,rgba(9,7,13,.92) 100%),
+      linear-gradient(90deg,rgba(9,7,13,.78) 0%,rgba(9,7,13,.40) 44%,rgba(9,7,13,.10) 100%),
+      url('/assets/hero-bg-desktop.jpg') center top / cover no-repeat!important;
+  }
+}
+
 </style>
 </head>
 <body>
