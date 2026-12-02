@@ -955,6 +955,44 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   }
 }
 
+
+/* LEVEL Academy responsive night-campus hero background */
+.hero{isolation:isolate!important;position:relative!important}
+.hero::after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  top:0;left:calc(50% - 50vw);width:100vw;height:calc(100% + 190px);
+  background:
+    linear-gradient(to bottom,rgba(9,7,13,.18) 0%,rgba(9,7,13,.30) 68%,rgba(9,7,13,.94) 100%),
+    linear-gradient(90deg,rgba(9,7,13,.84) 0%,rgba(9,7,13,.58) 38%,rgba(9,7,13,.18) 74%,rgba(9,7,13,.36) 100%),
+    url('/assets/hero-bg-desktop.jpg') center center / cover no-repeat;
+}
+.stats{
+  background:linear-gradient(100deg,rgba(26,16,31,.76),rgba(15,11,20,.70))!important;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+}
+@media (min-width:761px) and (max-width:1100px){
+  .hero::after{
+    height:calc(100% + 180px);
+    background:
+      linear-gradient(to bottom,rgba(9,7,13,.20) 0%,rgba(9,7,13,.34) 68%,rgba(9,7,13,.94) 100%),
+      linear-gradient(90deg,rgba(9,7,13,.80) 0%,rgba(9,7,13,.50) 45%,rgba(9,7,13,.16) 100%),
+      url('/assets/hero-bg-tablet.jpg') center center / cover no-repeat;
+  }
+}
+@media (max-width:760px){
+  .hero::after{
+    height:calc(100% + 225px);
+    background:
+      linear-gradient(to bottom,rgba(9,7,13,.16) 0%,rgba(9,7,13,.28) 68%,rgba(9,7,13,.96) 100%),
+      linear-gradient(90deg,rgba(9,7,13,.82) 0%,rgba(9,7,13,.55) 48%,rgba(9,7,13,.20) 100%),
+      url('/assets/hero-bg-mobile.jpg') center center / cover no-repeat;
+  }
+  .stats{
+    background:linear-gradient(100deg,rgba(15,10,22,.78),rgba(15,11,20,.74))!important;
+  }
+}
+
 </style>
 </head>
 <body>
