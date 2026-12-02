@@ -1330,6 +1330,42 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
   .hero-art{height:clamp(300px,88vw,370px)!important}
 }
 
+
+/* Mobile: place the night-campus artwork only inside the marked copy + CTA area */
+@media(max-width:760px){
+  .hero-copy{
+    position:relative!important;
+    z-index:3!important;
+    isolation:isolate!important;
+    background:transparent!important;
+  }
+  .hero-copy::before{
+    content:""!important;
+    position:absolute!important;
+    z-index:-1!important;
+    top:-22px!important;
+    bottom:0!important;
+    left:calc(50% - 50vw)!important;
+    right:calc(50% - 50vw)!important;
+    width:auto!important;
+    height:auto!important;
+    display:block!important;
+    pointer-events:none!important;
+    background:
+      linear-gradient(180deg,rgba(8,5,18,.12) 0%,rgba(8,5,18,.22) 55%,rgba(8,5,18,.58) 100%),
+      linear-gradient(90deg,rgba(8,5,18,.38) 0%,rgba(8,5,18,.12) 100%),
+      url('/assets/hero-bg-mobile.jpg') center center / cover no-repeat!important;
+    border-radius:0!important;
+  }
+  .hero::after{
+    display:none!important;
+    content:none!important;
+  }
+  .hero-art{
+    background:transparent!important;
+  }
+}
+
 </style>
 </head>
 <body>
