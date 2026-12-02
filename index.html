@@ -1305,6 +1305,31 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
 .hero,.stats{border-top:0!important}
 .hero::before{background:radial-gradient(ellipse at 78% 43%,rgba(90,30,180,.18),transparent 36%),radial-gradient(ellipse at 60% 80%,rgba(0,217,255,.10),transparent 38%)!important}
 
+
+/* Mobile hero: full-width copy and CTA first; anime character below */
+@media(max-width:760px){
+  .hero{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;min-height:0!important;height:auto!important;padding:22px 0 0!important;margin:0!important;overflow:visible!important}
+  .hero-copy{order:1!important;display:block!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0 0 12px!important;position:relative!important;z-index:5!important}
+  .hero-copy .eyebrow{display:inline-flex!important;max-width:100%!important;font-size:11px!important;line-height:1.2!important;padding:8px 12px!important}
+  .hero-copy h1{width:100%!important;max-width:100%!important;font-size:clamp(30px,8.1vw,42px)!important;line-height:1.08!important;letter-spacing:-1.15px!important;margin:16px 0 13px!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important}
+  .hero-copy .typewriter-copy{display:block!important;width:100%!important;height:5.1em!important;min-height:5.1em!important;max-height:5.1em!important;flex:0 0 5.1em!important;box-sizing:border-box!important;font-size:clamp(14px,3.8vw,16px)!important;line-height:1.55!important;margin:0 0 16px!important;padding:0!important;overflow:hidden!important;white-space:normal!important;overflow-wrap:normal!important;word-break:normal!important}
+  .hero-buttons{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:stretch!important;gap:10px!important;width:100%!important;margin:0!important;padding:0!important}
+  .hero-buttons a{display:flex!important;flex:1 1 0!important;width:auto!important;min-width:0!important;max-width:none!important;min-height:50px!important;justify-content:center!important;align-items:center!important;white-space:normal!important;text-align:center!important;padding:10px 8px!important;font-size:clamp(11px,3.1vw,13px)!important;line-height:1.25!important}
+  .hero-art{order:2!important;position:relative!important;display:flex!important;width:100%!important;height:clamp(330px,92vw,430px)!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;right:auto!important;left:auto!important;top:auto!important;bottom:auto!important;overflow:hidden!important;align-self:stretch!important;z-index:2!important;transform:none!important}
+  .hero-character{position:relative!important;inset:auto!important;display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;object-fit:contain!important;object-position:center bottom!important;transform:none!important;margin:0!important;mix-blend-mode:screen!important;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 94%,transparent 100%)!important;mask-image:linear-gradient(to bottom,#000 0%,#000 94%,transparent 100%)!important}
+  .hero-art .art-glow{width:85%!important;height:85%!important;left:7%!important;bottom:0!important}
+  .hero-art .floating-card{display:none!important}
+  .hero::after{inset:0!important;height:100%!important;bottom:auto!important;background:linear-gradient(180deg,rgba(8,6,14,.18) 0%,rgba(8,6,14,.30) 58%,rgba(8,6,14,.72) 100%),linear-gradient(90deg,rgba(8,6,14,.45) 0%,rgba(8,6,14,.18) 100%),url('/assets/hero-bg-mobile.jpg') center top / cover no-repeat!important}
+  .stats{position:relative!important;z-index:4!important;margin:0 0 32px!important;background:rgba(13,9,20,.90)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important}
+}
+@media(max-width:390px){
+  .hero-copy h1{font-size:clamp(28px,7.8vw,34px)!important}
+  .hero-copy .typewriter-copy{height:5.7em!important;min-height:5.7em!important;max-height:5.7em!important;flex-basis:5.7em!important;font-size:13.5px!important}
+  .hero-buttons{gap:7px!important}
+  .hero-buttons a{font-size:10.5px!important;padding:9px 5px!important}
+  .hero-art{height:clamp(300px,88vw,370px)!important}
+}
+
 </style>
 </head>
 <body>
