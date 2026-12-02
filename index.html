@@ -933,6 +933,40 @@ footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0;color:#a99eac;f
     flex-basis:8.2em!important;
   }
 }
+
+/* Final mobile hero correction: remove empty area and scale the character */
+@media(max-width:760px){
+  .hero{
+    display:grid!important;
+    grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)!important;
+    align-items:start!important;min-height:0!important;
+    padding:22px 0 12px!important;margin:0!important;overflow:visible!important;
+  }
+  .hero-copy{grid-column:1!important;grid-row:1!important;align-self:start!important;margin:0!important;padding:0!important;position:relative!important;z-index:3!important}
+  .hero-art{
+    grid-column:2!important;grid-row:1!important;align-self:stretch!important;
+    position:relative!important;width:100%!important;height:440px!important;min-height:440px!important;
+    margin:0!important;padding:0!important;overflow:visible!important;transform:none!important;
+  }
+  .hero-character{
+    position:absolute!important;top:-85px!important;right:-24px!important;left:auto!important;bottom:auto!important;
+    display:block!important;height:calc(100% + 95px)!important;width:auto!important;
+    max-height:none!important;max-width:none!important;object-fit:contain!important;object-position:center top!important;
+    transform:none!important;filter:drop-shadow(0 0 18px rgba(0,217,255,.2))!important;
+  }
+  .hero-copy .typewriter-copy{
+    height:6.8em!important;min-height:6.8em!important;max-height:6.8em!important;
+    flex:0 0 6.8em!important;overflow:hidden!important;margin-bottom:12px!important;
+  }
+  .hero-buttons{position:relative!important;z-index:4!important;margin:0!important}
+  .stats{position:relative!important;z-index:5!important;margin-top:0!important}
+  .art-glow{width:100%!important;height:100%!important}
+  .moon,.petal,.floating-card{display:none!important}
+}
+@media(max-width:390px){
+  .hero-art{height:420px!important;min-height:420px!important}
+  .hero-character{top:-74px!important;height:calc(100% + 84px)!important;right:-22px!important}
+}
 </style>
 </head>
 <body>
